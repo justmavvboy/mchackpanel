@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "eclipseclient",
+  "version": "${version}",
+  "name": "Eclipse Client",
+  "description": "A client-side Minecraft utility mod starter for Java 26.3.",
+  "authors": ["TeaHack"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.teahack.eclipse.EclipseClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
